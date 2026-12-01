@@ -1,26 +1,29 @@
 # Vivado generated files
 .Xil/
-.cache/
-.hw/
-.ip_user_files/
-.sim/
-.runs/
-
-# Vivado project metadata
 *.jou
 *.log
 *.str
 *.pb
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.tmp/
 
-# Simulation / waveform output
+# Simulation outputs
 *.wdb
 *.vcd
+*.vvp
 
-# Temporary files
-*.tmp
-*.bak
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
 *~
 
-# OS generated files
+# Operating system files
 .DS_Store
 Thumbs.db
